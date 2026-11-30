@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:44:11.054130+00:00",
+ "generated_at": "2026-11-30T23:27:06.534886+00:00",
  "sources": {
   "lcgms": {
    "label": "NYC DOE LCGMS school list (current)",
@@ -9,7 +9,7 @@
    "count": 290,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-11-29T18:43:48.549439+00:00"
+   "fetched_at": "2026-11-30T23:26:35.648678+00:00"
   },
   "opendata": {
    "label": "NYC Open Data school locations (2019-20 snapshot)",
@@ -19,7 +19,7 @@
    "count": 265,
    "historical": true,
    "scope": null,
-   "fetched_at": "2026-11-29T18:44:03.487374+00:00"
+   "fetched_at": "2026-11-30T23:26:51.402467+00:00"
   },
   "nysed": {
    "label": "NYSED data site (state school list)",
@@ -29,7 +29,7 @@
    "count": 286,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-11-29T18:44:04.130008+00:00"
+   "fetched_at": "2026-11-30T23:27:00.584881+00:00"
   },
   "suny": {
    "label": "SUNY Charter Schools Institute",
@@ -39,7 +39,7 @@
    "count": 196,
    "historical": false,
    "scope": "SUNY Trustees",
-   "fetched_at": "2026-11-29T18:44:08.081957+00:00"
+   "fetched_at": "2026-11-30T23:27:04.635339+00:00"
   }
  },
  "schools": [
@@ -386,7 +386,7 @@
    "name": "Achievement First Voyager Charter School",
    "beds": "331700861086",
    "dbn": "84K876",
-   "address": "35 STARR STREET",
+   "address": "35 Starr Street",
    "borough": "Brooklyn",
    "zip": "11221",
    "lat": 40.656276,
