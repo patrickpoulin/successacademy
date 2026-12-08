@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-07T23:52:01.774592+00:00",
+ "generated_at": "2026-12-08T21:58:17.132907+00:00",
  "sources": {
   "lcgms": {
    "label": "NYC DOE LCGMS school list (current)",
    "short": "DOE",
    "url": "https://infohub.nyced.org/in-our-schools/operations/lcgms",
    "ok": true,
-   "count": 290,
+   "count": 291,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-12-07T23:51:22.005249+00:00"
+   "fetched_at": "2026-12-08T21:57:32.877560+00:00"
   },
   "opendata": {
    "label": "NYC Open Data school locations (2019-20 snapshot)",
@@ -19,7 +19,7 @@
    "count": 265,
    "historical": true,
    "scope": null,
-   "fetched_at": "2026-12-07T23:51:31.662276+00:00"
+   "fetched_at": "2026-12-08T21:57:48.312638+00:00"
   },
   "nysed": {
    "label": "NYSED data site (state school list)",
@@ -29,7 +29,7 @@
    "count": 286,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-12-07T23:51:39.103610+00:00"
+   "fetched_at": "2026-12-08T21:57:51.155852+00:00"
   },
   "suny": {
    "label": "SUNY Charter Schools Institute",
@@ -39,7 +39,7 @@
    "count": 197,
    "historical": false,
    "scope": "SUNY Trustees",
-   "fetched_at": "2026-12-07T23:51:44.254105+00:00"
+   "fetched_at": "2026-12-08T21:57:55.713707+00:00"
   }
  },
  "schools": [
@@ -2262,6 +2262,28 @@
     "suny": "Democracy Prep Harlem Charter School"
    },
    "issues": []
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond Charter School",
+   "beds": null,
+   "dbn": null,
+   "address": "12 Westminster Road",
+   "borough": null,
+   "zip": "11552",
+   "lat": null,
+   "lon": null,
+   "grades": "0K,01,02,03,04,05",
+   "authorizer": null,
+   "in": {
+    "lcgms": true
+   },
+   "names": {
+    "lcgms": "Diamond Charter School"
+   },
+   "issues": [
+    "Not listed by NYSED"
+   ]
   },
   {
    "id": "321200860965",
