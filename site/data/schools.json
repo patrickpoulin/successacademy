@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:57:11.731044+00:00",
+ "generated_at": "2026-12-17T16:39:34.381145+00:00",
  "sources": {
   "lcgms": {
    "label": "NYC DOE LCGMS school list (current)",
@@ -9,7 +9,7 @@
    "count": 291,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-12-16T19:56:27.019061+00:00"
+   "fetched_at": "2026-12-17T16:39:03.193458+00:00"
   },
   "opendata": {
    "label": "NYC Open Data school locations (2019-20 snapshot)",
@@ -19,7 +19,7 @@
    "count": 265,
    "historical": true,
    "scope": null,
-   "fetched_at": "2026-12-16T19:56:35.047322+00:00"
+   "fetched_at": "2026-12-17T16:39:20.004825+00:00"
   },
   "nysed": {
    "label": "NYSED data site (state school list)",
@@ -29,7 +29,7 @@
    "count": 286,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-12-16T19:56:36.558768+00:00"
+   "fetched_at": "2026-12-17T16:39:21.032574+00:00"
   },
   "suny": {
    "label": "SUNY Charter Schools Institute",
@@ -39,7 +39,7 @@
    "count": 197,
    "historical": false,
    "scope": "SUNY Trustees",
-   "fetched_at": "2026-12-16T19:56:42.080317+00:00"
+   "fetched_at": "2026-12-17T16:39:29.904694+00:00"
   }
  },
  "schools": [
