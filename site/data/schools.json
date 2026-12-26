@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:15:52.099234+00:00",
+ "generated_at": "2026-12-26T16:33:56.271926+00:00",
  "sources": {
   "lcgms": {
    "label": "NYC DOE LCGMS school list (current)",
@@ -9,7 +9,7 @@
    "count": 291,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-12-25T17:15:20.920303+00:00"
+   "fetched_at": "2026-12-26T16:27:40.316330+00:00"
   },
   "opendata": {
    "label": "NYC Open Data school locations (2019-20 snapshot)",
@@ -19,17 +19,18 @@
    "count": 265,
    "historical": true,
    "scope": null,
-   "fetched_at": "2026-12-25T17:15:28.271455+00:00"
+   "fetched_at": "2026-12-26T16:27:45.612678+00:00"
   },
   "nysed": {
    "label": "NYSED data site (state school list)",
    "short": "NYSED",
-   "url": "https://data.nysed.gov/lists.php?type=school",
-   "ok": true,
-   "count": 286,
+   "url": "",
+   "ok": false,
+   "count": 0,
    "historical": false,
    "scope": null,
-   "fetched_at": "2026-12-25T17:15:29.127118+00:00"
+   "fetched_at": "2026-12-26T16:27:46.185577+00:00",
+   "error": "URLError: <urlopen error timed out>"
   },
   "suny": {
    "label": "SUNY Charter Schools Institute",
@@ -39,7 +40,7 @@
    "count": 197,
    "historical": false,
    "scope": "SUNY Trustees",
-   "fetched_at": "2026-12-25T17:15:33.931624+00:00"
+   "fetched_at": "2026-12-26T16:33:52.662874+00:00"
   }
  },
  "schools": [
@@ -58,13 +59,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Academic Leadership Charter School",
     "opendata": "Academic Leadership Charter School",
-    "nysed": "Academic Leadership Charter School",
     "suny": "Academic Leadership Charter School"
    },
    "issues": []
@@ -84,13 +83,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Academy of the City Charter School",
     "opendata": "Academy of the City Charter School",
-    "nysed": "Academy Of The City Charter School",
     "suny": "Academy of the City Charter School"
    },
    "issues": []
@@ -109,13 +106,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Access Bronx Charter School",
-    "opendata": "Bronx Charter School for Children",
-    "nysed": "Access Bronx Charter School"
+    "opendata": "Bronx Charter School for Children"
    },
    "issues": []
   },
@@ -138,7 +133,7 @@
     "suny": "Achievement First 11"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -156,13 +151,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Apollo Charter School",
     "opendata": "Achievement First Apollo Charter School",
-    "nysed": "Achievement First Apollo Cs",
     "suny": "Achievement First Apollo Charter School"
    },
    "issues": []
@@ -182,18 +175,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Aspire Charter School",
     "opendata": "Achievement First Aspire Charter School",
-    "nysed": "Achievement First Aspire Cs",
     "suny": "Achievement First Aspire Charter School"
    },
-   "issues": [
-    "BEDS code differs: DOE 38400010680; NYSED 331900860993"
-   ]
+   "issues": []
   },
   {
    "id": "332300860912",
@@ -210,13 +199,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Brownsville Charter School",
     "opendata": "Achievement First Brownsville Charter School",
-    "nysed": "Achievement First Brownsville Cs",
     "suny": "Achievement First Brownsville Charter School"
    },
    "issues": []
@@ -236,13 +223,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Bushwick Charter School",
     "opendata": "Achievement First Bushwick Charter School",
-    "nysed": "Achievement First Bushwick Cs",
     "suny": "Achievement First Bushwick Charter School"
    },
    "issues": []
@@ -262,13 +247,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Crown Heights Charter School",
     "opendata": "Achievement First Crown Heights Charter School",
-    "nysed": "Achievement First Crown Heights",
     "suny": "Achievement First Crown Heights Charter School"
    },
    "issues": []
@@ -288,13 +271,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First East New York Charter School",
     "opendata": "Achievement First East New York Charter School",
-    "nysed": "Achievement First East Ny Cs",
     "suny": "Achievement First East New York Charter School"
    },
    "issues": []
@@ -314,13 +295,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Endeavor Charter School",
     "opendata": "Achievement First Endeavor Charter School",
-    "nysed": "Achievement First Endeavor Cs",
     "suny": "Achievement First Endeavor Charter School"
    },
    "issues": []
@@ -339,17 +318,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Legacy Charter School",
-    "nysed": "Achievement First Legacy Cs",
     "suny": "Achievement First Legacy Charter School"
    },
-   "issues": [
-    "borough differs: DOE Queens; NYSED Brooklyn; SUNY Queens"
-   ]
+   "issues": []
   },
   {
    "id": "331900861072",
@@ -366,13 +341,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Linden Charter School",
     "opendata": "Achievement First Linden Elementary School",
-    "nysed": "Achievement First Linden Charter Sch",
     "suny": "Achievement First Linden Charter School"
    },
    "issues": []
@@ -392,13 +365,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First North Brooklyn Preparatory Charter School",
     "opendata": "Achievement First North Brooklyn Prep Charter Scho",
-    "nysed": "Achievement First North Brooklyn Pre",
     "suny": "Achievement First North Brooklyn Preparatory Charter School"
    },
    "issues": []
@@ -418,18 +389,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Achievement First Voyager Charter School",
     "opendata": "Achievement First Voyager Charter School",
-    "nysed": "Achievement First Voyager Charter",
     "suny": "Achievement First Voyager Charter School"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331700861086; NYSED 333200861086"
-   ]
+   "issues": []
   },
   {
    "id": "320900861154",
@@ -445,13 +412,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "AECI II: NYC Charter High School for Computer Engineering and Innovation",
-    "opendata": "AECI II: NYC Charter High School for Computer Engi",
-    "nysed": "Aeci Ii: Nyc Charter Hs"
+    "opendata": "AECI II: NYC Charter High School for Computer Engi"
    },
    "issues": []
   },
@@ -470,13 +435,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Amber Charter School East Harlem",
     "opendata": "Amber Charter School",
-    "nysed": "Amber Charter School East Harlem",
     "suny": "Amber Charter School East Harlem"
    },
    "issues": []
@@ -495,12 +458,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Amber Charter School Inwood",
-    "nysed": "Amber Charter School Inwood",
     "suny": "Amber Charter School Inwood"
    },
    "issues": []
@@ -519,13 +480,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "American Dream Charter School",
-    "opendata": "American Dream Charter School",
-    "nysed": "American Dream Charter School"
+    "opendata": "American Dream Charter School"
    },
    "issues": []
   },
@@ -542,12 +501,10 @@
    "grades": "0K,01,02,03,04,05",
    "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "American Dream Charter School II",
-    "nysed": "American Dream Cs Ii"
+    "lcgms": "American Dream Charter School II"
    },
    "issues": []
   },
@@ -570,7 +527,7 @@
     "suny": "Atmosphere Academy Public Charter School"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -588,13 +545,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bedford Stuyvesant New Beginnings Charter School",
     "opendata": "Bedford Stuyvesant New Beginnings Charter School",
-    "nysed": "Bedford Stuy New Beginnings Charter",
     "suny": "Bedford Stuyvesant New Beginnings Charter School 2"
    },
    "issues": []
@@ -612,12 +567,10 @@
    "grades": "0K,01,02,03",
    "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "Bedford Stuyvesant New Beginnings Charter School II",
-    "nysed": "Bedford Stuy-New Beginnings Cs 2"
+    "lcgms": "Bedford Stuyvesant New Beginnings Charter School II"
    },
    "issues": []
   },
@@ -636,13 +589,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Beginning with Children Charter School II",
     "opendata": "Beginning with Children Charter School II",
-    "nysed": "Beginning With Children Cs Ii",
     "suny": "Beginning with Children Charter School II"
    },
    "issues": []
@@ -661,17 +612,13 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Bold Charter School",
-    "opendata": "Bold Charter School",
-    "nysed": "Bold Charter School"
+    "opendata": "Bold Charter School"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 320800861143; NYSED 321200861143"
-   ]
+   "issues": []
   },
   {
    "id": "353100861144",
@@ -687,13 +634,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Bridge Preparatory Charter School",
-    "opendata": "Bridge Preparatory Charter School",
-    "nysed": "Bridge Preparatory Cs"
+    "opendata": "Bridge Preparatory Charter School"
    },
    "issues": []
   },
@@ -711,12 +656,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brilla Caritas Charter School",
-    "nysed": "Brilla Caritas Charter School",
     "suny": "Brilla Caritas Charter School"
    },
    "issues": []
@@ -736,13 +679,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brilla College Preparatory Charter School",
     "opendata": "Brilla College Prep Charter School",
-    "nysed": "Brilla College Prep Cs",
     "suny": "Brilla College Preparatory Charter School"
    },
    "issues": []
@@ -761,17 +702,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brilla Pax Charter School",
-    "nysed": "Brilla Pax Charter School",
     "suny": "Brilla Pax Charter School"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 321000861161; NYSED 320900861161"
-   ]
+   "issues": []
   },
   {
    "id": "320700861106",
@@ -788,13 +725,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brilla Veritas Charter School",
     "opendata": "Brilla Veritas Charter School",
-    "nysed": "Brilla Veritas Charter School",
     "suny": "Brilla Veritas Charter School"
    },
    "issues": []
@@ -813,13 +748,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Bronx Academy of Promise Charter School",
-    "opendata": "Bronx Academy of Promise Charter School",
-    "nysed": "Bronx Academy Of Promise Cs"
+    "opendata": "Bronx Academy of Promise Charter School"
    },
    "issues": []
   },
@@ -837,13 +770,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Bronx Arts and Science Charter School",
-    "opendata": "Bronx Arts and Science Charter School",
-    "nysed": "Bronx Arts And Science Cs"
+    "opendata": "Bronx Arts and Science Charter School"
    },
    "issues": []
   },
@@ -862,13 +793,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Better Learning",
     "opendata": "Bronx Charter School for Better Learning",
-    "nysed": "Bronx Cs-Better Learning",
     "suny": "Bronx Charter School for Better Learning"
    },
    "issues": []
@@ -892,7 +821,7 @@
     "suny": "Bronx Charter School for Better Learning II"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -910,13 +839,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence",
     "opendata": "Bronx Charter School for Excellence",
-    "nysed": "Bronx Cs For Excellence",
     "suny": "Bronx Charter School for Excellence"
    },
    "issues": []
@@ -936,13 +863,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 2",
     "opendata": "Bronx Charter School for Excellence II",
-    "nysed": "Bronx Cs For Excellence 2",
     "suny": "Bronx Charter School for Excellence 2"
    },
    "issues": []
@@ -962,13 +887,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 3",
     "opendata": "Bronx Charter School for Excellence 3",
-    "nysed": "Bronx Charter-Excellence 3",
     "suny": "Bronx Charter School for Excellence 3"
    },
    "issues": []
@@ -988,13 +911,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 4",
     "opendata": "Bronx Charter School for Excellence 4",
-    "nysed": "Bronx Charter-Excellence 4",
     "suny": "Bronx Charter School for Excellence 4"
    },
    "issues": []
@@ -1014,13 +935,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 5",
     "opendata": "Bronx Charter School for Excellence 5",
-    "nysed": "Bronx Charter Sch For Excellence 5",
     "suny": "Bronx Charter School for Excellence 5"
    },
    "issues": []
@@ -1040,13 +959,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 6",
     "opendata": "Girls Preparatory Charter School of the Bronx",
-    "nysed": "Bronx Cs For Excellence 6",
     "suny": "Bronx Charter School for Excellence 6"
    },
    "issues": []
@@ -1066,13 +983,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 7",
     "opendata": "Boys Preparatory Charter School of New York",
-    "nysed": "Bronx Cs For Excellence 7",
     "suny": "Bronx Charter School for Excellence 7"
    },
    "issues": []
@@ -1091,17 +1006,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 8",
-    "nysed": "Bronx Cs For Excellence 8",
     "suny": "Bronx Charter School for Excellence 8"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 320700861179; NYSED 321000861179"
-   ]
+   "issues": []
   },
   {
    "id": "321200860866",
@@ -1118,13 +1029,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Excellence 9",
     "opendata": "Girls Preparatory Charter School of New York",
-    "nysed": "Bronx Cs For Excellence 9",
     "suny": "Bronx Charter School for Excellence 9"
    },
    "issues": []
@@ -1143,13 +1052,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Bronx Charter School for the Arts",
-    "opendata": "Bronx Charter School for the Arts",
-    "nysed": "Bronx Charter School For The Arts"
+    "opendata": "Bronx Charter School for the Arts"
    },
    "issues": []
   },
@@ -1167,13 +1074,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Bronx Community Charter School",
-    "opendata": "Bronx Community Charter School",
-    "nysed": "Bronx Community Charter School"
+    "opendata": "Bronx Community Charter School"
    },
    "issues": []
   },
@@ -1191,13 +1096,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Bronx Global Learning Institute for Girls Charter School",
-    "opendata": "Bronx Global Learning Institute for Girls Charter",
-    "nysed": "Bglig-Shirley Rodriguez-Remeneski Cs"
+    "opendata": "Bronx Global Learning Institute for Girls Charter"
    },
    "issues": []
   },
@@ -1216,13 +1119,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Preparatory Charter School",
     "opendata": "Bronx Preparatory Charter School",
-    "nysed": "Bronx Prep Charter School",
     "suny": "Bronx Preparatory Charter School"
    },
    "issues": []
@@ -1242,18 +1143,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Ascend Charter School",
     "opendata": "Brooklyn Ascend Charter School",
-    "nysed": "Brooklyn Ascend Charter School",
     "suny": "Brooklyn Ascend Charter School"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331800860916; NYSED 332300860916"
-   ]
+   "issues": []
   },
   {
    "id": "331300861177",
@@ -1269,17 +1166,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Ascend Charter School 6",
-    "nysed": "Brooklyn Ascend Charter School 6",
     "suny": "Brooklyn Ascend Charter School 6"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331300861177; NYSED 331800861177"
-   ]
+   "issues": []
   },
   {
    "id": "331400860809",
@@ -1295,13 +1188,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Brooklyn Charter School",
-    "opendata": "Brooklyn Charter School",
-    "nysed": "Brooklyn Charter School"
+    "opendata": "Brooklyn Charter School"
    },
    "issues": []
   },
@@ -1320,13 +1211,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Dreams Charter School",
     "opendata": "Brooklyn Dreams Charter School",
-    "nysed": "Brooklyn Dreams Charter School",
     "suny": "Brooklyn Dreams Charter School"
    },
    "issues": []
@@ -1368,13 +1257,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Emerging Leaders Academy Charter School",
     "opendata": "Brooklyn Emerging Leaders Academy",
-    "nysed": "Brooklyn Emerging Leaders Academy Cs",
     "suny": "Brooklyn Emerging Leaders Academy Charter School"
    },
    "issues": []
@@ -1394,13 +1281,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Excelsior Charter School",
     "opendata": "Brooklyn Excelsior Charter School",
-    "nysed": "Brooklyn Excelsior Cs",
     "suny": "Brooklyn Excelsior Charter School"
    },
    "issues": []
@@ -1419,13 +1304,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Brooklyn Laboratory Charter School",
-    "opendata": "Brooklyn LAB\u00a0Charter School",
-    "nysed": "Brooklyn Laboratory Charter School"
+    "opendata": "Brooklyn LAB\u00a0Charter School"
    },
    "issues": []
   },
@@ -1444,13 +1327,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Prospect Charter School Bed-Stuy Clinton Hill Campus",
     "opendata": "The International Charter School of New York",
-    "nysed": "Brooklyn Prospect Cs Bed-Stuy",
     "suny": "Brooklyn Prospect Charter School Bed-Stuy Clinton Hill Campus"
    },
    "issues": []
@@ -1470,13 +1351,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Rosedale",
     "opendata": "Success Academy Charter School - Rosedale - New Yo",
-    "nysed": "Success Academy Cs - Rosedale",
     "suny": "Brooklyn Prospect Charter School Downtown Campus"
    },
    "issues": []
@@ -1496,13 +1375,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Prospect Charter School Sunset Yards Campus",
     "opendata": "Brooklyn Prospect Charter School 15.2",
-    "nysed": "Brooklyn Prospect Cs Sunset Yards",
     "suny": "Brooklyn Prospect Charter School Sunset Yards Campus"
    },
    "issues": []
@@ -1522,18 +1399,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brooklyn Prospect Charter School Windsor Terrace Campus",
     "opendata": "Brooklyn Prospect Charter School",
-    "nysed": "Brooklyn Prospect Cs Windsor Terrace",
     "suny": "Brooklyn Prospect Charter School Windsor Terrace Campus"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331800860935; NYSED 331500860935"
-   ]
+   "issues": []
   },
   {
    "id": "331500861156",
@@ -1549,13 +1422,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Brooklyn RISE Charter School",
-    "opendata": "Brooklyn RISE Charter School",
-    "nysed": "Brooklyn Rise Charter School"
+    "opendata": "Brooklyn RISE Charter School"
    },
    "issues": []
   },
@@ -1573,13 +1444,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Brooklyn Scholars Charter School",
-    "opendata": "Brooklyn Scholars Charter School",
-    "nysed": "Brooklyn Scholars Charter School"
+    "opendata": "Brooklyn Scholars Charter School"
    },
    "issues": []
   },
@@ -1597,13 +1466,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Brooklyn Urban Garden Charter School",
-    "opendata": "Brooklyn Urban Garden Charter School",
-    "nysed": "Brooklyn Urban Garden Charter"
+    "opendata": "Brooklyn Urban Garden Charter School"
    },
    "issues": []
   },
@@ -1622,13 +1489,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Broome Street Academy Charter High School",
     "opendata": "Broome Street Academy Charter School",
-    "nysed": "Broome St Academy Charter Hs",
     "suny": "Broome Street Academy Charter High School"
    },
    "issues": []
@@ -1648,13 +1513,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brownsville Ascend Charter School",
     "opendata": "Brownsville Ascend Charter School",
-    "nysed": "Brownsville Ascend Charter School",
     "suny": "Brownsville Ascend Charter School"
    },
    "issues": []
@@ -1674,13 +1537,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Brownsville Collegiate Charter School",
     "opendata": "Brownsville Collegiate Charter School",
-    "nysed": "Brownsville Collegiate Cs",
     "suny": "Brownsville Collegiate Charter School"
    },
    "issues": []
@@ -1700,13 +1561,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bushwick Ascend Charter School",
     "opendata": "Bushwick Ascend Charter School",
-    "nysed": "Bushwick Ascend Charter School",
     "suny": "Bushwick Ascend Charter School"
    },
    "issues": []
@@ -1726,13 +1585,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Canarsie Ascend Charter School",
     "opendata": "Canarsie Ascend Charter School",
-    "nysed": "Canarsie Ascend Charter School",
     "suny": "Canarsie Ascend Charter School"
    },
    "issues": []
@@ -1751,12 +1608,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Capital Preparatory Bronx Charter School",
-    "nysed": "Capital Preparatory Bronx Cs",
     "suny": "Capital Preparatory Bronx Charter School"
    },
    "issues": []
@@ -1776,13 +1631,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Capital Preparatory Harlem Charter School",
     "opendata": "Capital Preparatory (CP) Harlem Charter School",
-    "nysed": "Capital Prep (Cp) Harlem Cs",
     "suny": "Capital Preparatory Harlem Charter School"
    },
    "issues": []
@@ -1802,13 +1655,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Cardinal McCloskey Community Charter School",
     "opendata": "Cardinal McCloskey Community Charter School",
-    "nysed": "Cardinal Mccloskey Community Cs",
     "suny": "Cardinal McCloskey Community Charter School"
    },
    "issues": []
@@ -1828,13 +1679,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Central Brooklyn Ascend Charter School",
     "opendata": "Central Brooklyn Ascend Charter School",
-    "nysed": "Central Brooklyn Ascend Charter",
     "suny": "Central Brooklyn Ascend Charter School"
    },
    "issues": []
@@ -1854,13 +1703,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Central Queens Academy Charter School",
     "opendata": "Central Queens Academy Charter School",
-    "nysed": "Central Queens Academy Cs",
     "suny": "Central Queens Academy Charter School"
    },
    "issues": []
@@ -1879,12 +1726,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Central Queens Academy Charter School II",
-    "nysed": "Central Queens Academy Cs Ii",
     "suny": "Central Queens Academy Charter School II"
    },
    "issues": []
@@ -1903,13 +1748,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Challenge Preparatory Charter School",
-    "opendata": "Challenge Preparatory Charter School",
-    "nysed": "Challenge Preparatory Charter School"
+    "opendata": "Challenge Preparatory Charter School"
    },
    "issues": []
   },
@@ -1927,13 +1770,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Charter High School for Law and Social Justice",
-    "opendata": "Charter High School for Law and Social Justice",
-    "nysed": "Cs For Law And Social Justice"
+    "opendata": "Charter High School for Law and Social Justice"
    },
    "issues": []
   },
@@ -1952,13 +1793,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Children's Aid College Preparatory Charter School",
     "opendata": "Children's Aid College Prep Charter School",
-    "nysed": "Children'S Aid College Prep Cs",
     "suny": "Children's Aid College Prep Charter School"
    },
    "issues": []
@@ -1983,9 +1822,7 @@
     "lcgms": "Choice Charter School",
     "opendata": "New York City Montessori Charter School"
    },
-   "issues": [
-    "Not listed by NYSED"
-   ]
+   "issues": []
   },
   {
    "id": "331900861065",
@@ -2007,9 +1844,7 @@
     "lcgms": "Collegiate Academy for Mathematics and Personal Awareness Charter School",
     "opendata": "Collegiate Academy for Math and Personal Awareness"
    },
-   "issues": [
-    "Not listed by NYSED"
-   ]
+   "issues": []
   },
   {
    "id": "331300860810",
@@ -2026,13 +1861,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Community Partnership Charter School",
     "opendata": "Community Partnership Charter School",
-    "nysed": "Community Partnership Cs",
     "suny": "Community Partnership Charter School"
    },
    "issues": []
@@ -2051,13 +1884,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Community Roots Charter School",
-    "opendata": "Community Roots Charter School",
-    "nysed": "Community Roots Charter School"
+    "opendata": "Community Roots Charter School"
    },
    "issues": []
   },
@@ -2075,13 +1906,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Compass Charter School",
-    "opendata": "Compass Charter School",
-    "nysed": "Compass Charter School"
+    "opendata": "Compass Charter School"
    },
    "issues": []
   },
@@ -2100,13 +1929,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Coney Island Preparatory Public Charter School",
     "opendata": "Coney Island Preparatory Public Charter School",
-    "nysed": "Coney Island Prep Public Cs",
     "suny": "Coney Island Preparatory Public Charter School"
    },
    "issues": []
@@ -2125,13 +1952,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Creo College Preparatory Charter School",
-    "opendata": "Creo College Preparatory Charter School",
-    "nysed": "Creo College Prep Charter School"
+    "opendata": "Creo College Preparatory Charter School"
    },
    "issues": []
   },
@@ -2149,13 +1974,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Cultural Arts Academy Charter School At Spring Creek",
-    "opendata": "The Cultural Arts Academy at Spring Creek Charter",
-    "nysed": "Cultural Arts Academy-Spring Creek"
+    "opendata": "The Cultural Arts Academy at Spring Creek Charter"
    },
    "issues": []
   },
@@ -2174,13 +1997,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Cypress Hills Ascend Charter School",
     "opendata": "Cypress Hills Ascend Charter School",
-    "nysed": "Cypress Hills Ascend Cs",
     "suny": "Cypress Hills Ascend Charter School"
    },
    "issues": []
@@ -2200,13 +2021,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Democracy Preparatory Charter School",
     "opendata": "Democracy Prep Charter School",
-    "nysed": "Democracy Prep Charter School",
     "suny": "Democracy Preparatory Charter School"
    },
    "issues": []
@@ -2226,13 +2045,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Democracy Preparatory Endurance Charter School",
     "opendata": "Democracy Prep Endurance Charter School",
-    "nysed": "Democracy Prep Endurance Cs",
     "suny": "Democracy Prep Endurance Charter School"
    },
    "issues": []
@@ -2252,13 +2069,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Democracy Preparatory Harlem Charter School",
     "opendata": "Democracy Prep Harlem Charter School",
-    "nysed": "Democracy Prep Harlem Charter School",
     "suny": "Democracy Prep Harlem Charter School"
    },
    "issues": []
@@ -2281,9 +2096,7 @@
    "names": {
     "lcgms": "Diamond Charter School"
    },
-   "issues": [
-    "Not listed by NYSED"
-   ]
+   "issues": []
   },
   {
    "id": "321200860965",
@@ -2299,13 +2112,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Dr. Richard Izquierdo Health and Science Charter School",
-    "opendata": "Dr. Richard Izquierdo Health and Science Charter S",
-    "nysed": "Dr R Izquierdo Health/Science Cs"
+    "opendata": "Dr. Richard Izquierdo Health and Science Charter S"
    },
    "issues": []
   },
@@ -2324,13 +2135,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "DREAM Charter School East Harlem",
     "opendata": "DREAM Charter School",
-    "nysed": "Dream Charter School East Harlem",
     "suny": "DREAM Charter School East Harlem"
    },
    "issues": []
@@ -2349,12 +2158,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Dream Charter School Highbridge",
-    "nysed": "Dream Charter School-Highbridge",
     "suny": "DREAM Charter School Highbridge"
    },
    "issues": []
@@ -2374,13 +2181,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Dream Charter School Mott Haven",
     "opendata": "DREAM Mott Haven Charter School",
-    "nysed": "Dream Charter School Mott Haven",
     "suny": "DREAM Charter School Mott Haven"
    },
    "issues": []
@@ -2399,12 +2204,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Earl Monroe New Renaissance Basketball Charter School",
-    "nysed": "E Monroe New Renaissance Basketball",
     "suny": "Earl Monroe New Renaissance Basketball Charter School"
    },
    "issues": []
@@ -2423,13 +2226,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Early College Charter School",
-    "opendata": "Lois and Richard Nicotra Early College Charter Sch",
-    "nysed": "Early College Charter School"
+    "opendata": "Lois and Richard Nicotra Early College Charter Sch"
    },
    "issues": []
   },
@@ -2448,13 +2249,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "East Brooklyn Ascend Charter School",
     "opendata": "East Brooklyn Ascend Charter School",
-    "nysed": "East Brooklyn Ascend Cs",
     "suny": "East Brooklyn Ascend Charter School"
    },
    "issues": []
@@ -2474,13 +2273,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "East Flatbush Ascend Charter School",
     "opendata": "East Flatbush Ascend Charter School",
-    "nysed": "East Flatbush Ascend Charter",
     "suny": "East Flatbush Ascend Charter School"
    },
    "issues": []
@@ -2500,13 +2297,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "East Harlem Scholars Academy Charter School",
     "opendata": "East Harlem Scholars Academy Charter School",
-    "nysed": "East Harlem Scholars Academy Cs",
     "suny": "East Harlem Scholars Academy Charter School"
    },
    "issues": []
@@ -2526,13 +2321,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "East Harlem Scholars Academy Charter School II",
     "opendata": "East Harlem Scholars Academy Charter School II",
-    "nysed": "East Harlem Scholars Academy Cs Ii",
     "suny": "East Harlem Scholars Academy Charter School II"
    },
    "issues": []
@@ -2551,13 +2344,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Edmund W. Gordon Brooklyn Laboratory Charter School",
-    "opendata": "Edmund W. Gordon Brooklyn Laboratory Charter Schoo",
-    "nysed": "Edmund W Gordon Brooklyn Laboratory"
+    "opendata": "Edmund W. Gordon Brooklyn Laboratory Charter Schoo"
    },
    "issues": []
   },
@@ -2576,13 +2367,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Elm Community Charter School",
     "opendata": "Elm Community Charter School",
-    "nysed": "Elm Community Charter School",
     "suny": "Elm Community Charter School"
    },
    "issues": []
@@ -2601,13 +2390,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "EMBER Charter School for Mindful Education, Innovation and Transformation",
-    "opendata": "EMBER Charter School for Mindful Education, Innova",
-    "nysed": "Ember Charter School"
+    "opendata": "EMBER Charter School for Mindful Education, Innova"
    },
    "issues": []
   },
@@ -2625,13 +2412,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Emblaze Academy Charter School",
-    "opendata": "Emblaze Academy Charter School",
-    "nysed": "Emblaze Academy Charter School"
+    "opendata": "Emblaze Academy Charter School"
    },
    "issues": []
   },
@@ -2653,9 +2438,7 @@
    "names": {
     "lcgms": "EverGreen Charter School"
    },
-   "issues": [
-    "Not listed by NYSED"
-   ]
+   "issues": []
   },
   {
    "id": "331700860841",
@@ -2671,13 +2454,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Explore Charter School",
-    "opendata": "Explore Charter School",
-    "nysed": "Explore Charter School"
+    "opendata": "Explore Charter School"
    },
    "issues": []
   },
@@ -2700,7 +2481,7 @@
     "suny": "Explore Charter School - Canarsie"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -2722,7 +2503,7 @@
     "suny": "Explore Charter School - Crown Heights"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -2744,7 +2525,7 @@
     "suny": "Explore Charter School - Flatbush"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -2761,13 +2542,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Explore Empower Charter School",
-    "opendata": "Explore Empower Charter School",
-    "nysed": "Explore Empower Charter School"
+    "opendata": "Explore Empower Charter School"
    },
    "issues": []
   },
@@ -2807,13 +2586,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Explore Excel Charter School",
-    "opendata": "Explore Excel Charter School",
-    "nysed": "Explore Excel Charter School"
+    "opendata": "Explore Excel Charter School"
    },
    "issues": []
   },
@@ -2828,16 +2605,16 @@
    "lat": 40.840262,
    "lon": -73.918665,
    "grades": "0K,01,02,03,04,05",
-   "authorizer": null,
+   "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true
+    "suny": true
    },
    "names": {
     "lcgms": "Family Life Academy Charter School",
     "opendata": "Family Life Academy Charter School",
-    "nysed": "Family Life Academy Charter"
+    "suny": "Family Life Academy Charter School"
    },
    "issues": []
   },
@@ -2856,13 +2633,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Family Life Academy Charter School II",
     "opendata": "Family Life Academy Charter School II",
-    "nysed": "Family Life Academy Cs Ii",
     "suny": "Family Life Academy Charter School II"
    },
    "issues": []
@@ -2882,13 +2657,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Family Life Academy Charter School III",
     "opendata": "Family Life Academy Charter School III",
-    "nysed": "Family Life Academy Cs Iii",
     "suny": "Family Life Academy Charter School III"
    },
    "issues": []
@@ -2907,12 +2680,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Family Life Academy Charter Schools High School",
-    "nysed": "Family Life Academy Cs Hs",
     "suny": "Family Life Academy Charter Schools High School"
    },
    "issues": []
@@ -2932,13 +2703,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Flatbush Ascend Charter School",
     "opendata": "Lefferts Gardens Ascend Charter School",
-    "nysed": "Flatbush Ascend Cs",
     "suny": "Flatbush Ascend Charter School"
    },
    "issues": []
@@ -2958,13 +2727,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Forte Preparatory Academy Charter School",
     "opendata": "Forte Preparatory Academy Charter School",
-    "nysed": "Forte Preparatory Academy Cs",
     "suny": "Forte Preparatory Academy Charter School"
    },
    "issues": []
@@ -2983,13 +2750,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Future Leaders Institute Charter School",
-    "opendata": "Future Leaders Institute Charter School",
-    "nysed": "Future Leaders Institute Cs"
+    "opendata": "Future Leaders Institute Charter School"
    },
    "issues": []
   },
@@ -3007,13 +2772,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Global Community Charter School",
-    "opendata": "Global Community Charter School",
-    "nysed": "Global Community Charter School"
+    "opendata": "Global Community Charter School"
    },
    "issues": []
   },
@@ -3032,13 +2795,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Grand Concourse Academy Charter School",
     "opendata": "Grand Concourse Charter School",
-    "nysed": "Grand Concourse Academy Cs",
     "suny": "Grand Concourse Academy Charter School"
    },
    "issues": []
@@ -3057,13 +2818,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Great Oaks Kathleen Sherry Charter School",
-    "opendata": "Great Oaks Charter School",
-    "nysed": "Great Oaks Kathleen Sherry Cs"
+    "opendata": "Great Oaks Charter School"
    },
    "issues": []
   },
@@ -3081,13 +2840,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Growing Up Green Charter School",
-    "opendata": "Growing Up Green Charter School",
-    "nysed": "Growing Up Green Charter School"
+    "opendata": "Growing Up Green Charter School"
    },
    "issues": []
   },
@@ -3105,13 +2862,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Growing Up Green Charter School II",
-    "opendata": "Growing Up Green Charter School II",
-    "nysed": "Growing Up Green Cs Ii"
+    "opendata": "Growing Up Green Charter School II"
    },
    "issues": []
   },
@@ -3151,13 +2906,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Harlem Children's Zone Promise Academy Charter School",
-    "opendata": "Harlem Children's Zone Promise Academy 1 Charter S",
-    "nysed": "Harlem Children'S Zone Promise"
+    "opendata": "Harlem Children's Zone Promise Academy 1 Charter S"
    },
    "issues": []
   },
@@ -3175,13 +2928,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Harlem Children's Zone Promise Academy II Charter School",
-    "opendata": "Harlem Children's Zone Promise Academy II Charter",
-    "nysed": "Harlem Children'S Zone Academy Ii"
+    "opendata": "Harlem Children's Zone Promise Academy II Charter"
    },
    "issues": []
   },
@@ -3222,13 +2973,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Harlem Link Charter School",
     "opendata": "Harlem Link Charter School",
-    "nysed": "Harlem Link Charter School",
     "suny": "Harlem Link Charter School"
    },
    "issues": []
@@ -3248,13 +2997,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Harlem Prep Charter School",
     "opendata": "Harlem Prep Charter School",
-    "nysed": "Harlem Prep Charter School",
     "suny": "Harlem Prep Charter School"
    },
    "issues": []
@@ -3274,13 +3021,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Harlem Village Academy East Charter School",
     "opendata": "Harlem Village Academy East Charter School",
-    "nysed": "Harlem Village Academy East Cs",
     "suny": "Harlem Village Academy East Charter School"
    },
    "issues": []
@@ -3300,13 +3045,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Harlem Village Academy North Charter School",
     "opendata": "Harlem Village Academy West Charter School",
-    "nysed": "Harlem Village Acad North Cs",
     "suny": "Harlem Village Academy North Charter School"
    },
    "issues": []
@@ -3326,13 +3069,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Harlem Village Academy West Charter School",
     "opendata": "Harlem Village Academy West 2 Charter School",
-    "nysed": "Harlem Village Acad West Cs",
     "suny": "Harlem Village Academy West Charter School"
    },
    "issues": []
@@ -3373,17 +3114,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Haven Charter High School",
-    "nysed": "Haven Charter High School",
     "suny": "Haven Charter High School"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 320800861200; NYSED 321100861200"
-   ]
+   "issues": []
   },
   {
    "id": "332200860955",
@@ -3399,13 +3136,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Hebrew Language Academy Charter School",
-    "opendata": "Hebrew Language Academy Charter School",
-    "nysed": "Hebrew Language Academy Cs"
+    "opendata": "Hebrew Language Academy Charter School"
    },
    "issues": []
   },
@@ -3423,13 +3158,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Hebrew Language Academy Charter School 2",
-    "opendata": "Hebrew Language Academy Charter School 2",
-    "nysed": "Hebrew Language Academy Cs 2"
+    "opendata": "Hebrew Language Academy Charter School 2"
    },
    "issues": []
   },
@@ -3469,13 +3202,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Hellenic Classical Charter School",
-    "opendata": "Hellenic Classical Charter School",
-    "nysed": "Hellenic Classical Cs Park Slope"
+    "opendata": "Hellenic Classical Charter School"
    },
    "issues": []
   },
@@ -3493,13 +3224,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Hellenic Classical Charter School - Staten Island",
-    "opendata": "Hellenic Classical Charter School - Staten Island",
-    "nysed": "Hellenic Classical Cs -Staten Island"
+    "opendata": "Hellenic Classical Charter School - Staten Island"
    },
    "issues": []
   },
@@ -3517,13 +3246,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Hyde Leadership Charter School - Brooklyn",
-    "opendata": "Hyde Leadership Charter School- Brooklyn",
-    "nysed": "Hyde Leadership Cs-Brooklyn"
+    "opendata": "Hyde Leadership Charter School- Brooklyn"
    },
    "issues": []
   },
@@ -3542,13 +3269,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Icahn Charter School 1",
     "opendata": "Icahn Charter School",
-    "nysed": "Icahn Charter School 1",
     "suny": "Icahn Charter School 1"
    },
    "issues": []
@@ -3568,13 +3293,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Icahn Charter School 2",
     "opendata": "Icahn Charter School 2",
-    "nysed": "Icahn Charter School 2",
     "suny": "Icahn Charter School 2"
    },
    "issues": []
@@ -3594,13 +3317,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Icahn Charter School 3",
     "opendata": "Icahn Charter School 3",
-    "nysed": "Icahn Charter School 3",
     "suny": "Icahn Charter School 3"
    },
    "issues": []
@@ -3620,13 +3341,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Icahn Charter School 4",
     "opendata": "Icahn Charter School 4",
-    "nysed": "Icahn Charter School 4",
     "suny": "Icahn Charter School 4"
    },
    "issues": []
@@ -3646,13 +3365,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Icahn Charter School 5",
     "opendata": "Icahn Charter School 5",
-    "nysed": "Icahn Charter School 5",
     "suny": "Icahn Charter School 5"
    },
    "issues": []
@@ -3672,13 +3389,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Icahn Charter School 6",
     "opendata": "Icahn Charter School 6",
-    "nysed": "Icahn Charter School 6",
     "suny": "Icahn Charter School 6"
    },
    "issues": []
@@ -3698,13 +3413,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Icahn Charter School 7",
     "opendata": "Icahn Charter School 7",
-    "nysed": "Icahn Charter School 7",
     "suny": "Icahn Charter School 7"
    },
    "issues": []
@@ -3723,17 +3436,13 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Imagine Me Leadership Charter School",
-    "opendata": "Imagine Me Leadership Charter School",
-    "nysed": "Imagine Me Leadership Charter School"
+    "opendata": "Imagine Me Leadership Charter School"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331900860973; NYSED 332300860973"
-   ]
+   "issues": []
   },
   {
    "id": "310400860968",
@@ -3749,13 +3458,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Innovation Charter High School",
-    "opendata": "Renaissance Charter High School for Innovation",
-    "nysed": "Innovation Charter High School"
+    "opendata": "Renaissance Charter High School for Innovation"
    },
    "issues": []
   },
@@ -3777,9 +3484,7 @@
    "names": {
     "lcgms": "Intellectus Preparatory Charter School"
    },
-   "issues": [
-    "Not listed by NYSED"
-   ]
+   "issues": []
   },
   {
    "id": "321000860904",
@@ -3796,13 +3501,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "International Leadership Charter High School",
     "opendata": "International Leadership Charter High School",
-    "nysed": "International Leadership Charter Hs",
     "suny": "International Leadership Charter High School"
    },
    "issues": []
@@ -3821,13 +3524,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Inwood Academy for Leadership Charter School",
-    "opendata": "Inwood Academy for Leadership Charter School",
-    "nysed": "Inwood Acad For Leadership Cs"
+    "opendata": "Inwood Academy for Leadership Charter School"
    },
    "issues": []
   },
@@ -3845,13 +3546,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Ivy Hill Preparatory Charter School",
-    "opendata": "Ivy Hill Preparatory Charter School",
-    "nysed": "Ivy Hill Prep Charter School"
+    "opendata": "Ivy Hill Preparatory Charter School"
    },
    "issues": []
   },
@@ -3869,13 +3568,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "John V. Lindsay Wildcat Academy Charter School",
-    "opendata": "John V. Lindsay Wildcat Academy Charter School",
-    "nysed": "John V Lindsay Wildcat Academy Cs"
+    "opendata": "John V. Lindsay Wildcat Academy Charter School"
    },
    "issues": []
   },
@@ -3893,13 +3590,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "John W. Lavelle Preparatory Charter School",
-    "opendata": "John W. Lavelle Preparatory Charter School",
-    "nysed": "John W Lavelle Prep Charter School"
+    "opendata": "John W. Lavelle Preparatory Charter School"
    },
    "issues": []
   },
@@ -3939,13 +3634,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "KIPP Academy Charter School",
-    "opendata": "KIPP Academy Charter School",
-    "nysed": "Kipp Academy Charter School"
+    "opendata": "KIPP Academy Charter School"
    },
    "issues": []
   },
@@ -3964,13 +3657,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "KIPP Always Mentally Prepared Charter School",
     "opendata": "KIPP AMP Charter School",
-    "nysed": "Kipp Amp Charter School",
     "suny": "KIPP Always Mentally Prepared Charter School"
    },
    "issues": []
@@ -3988,12 +3679,10 @@
    "grades": "06,07,08,09,10,11,12",
    "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "KIPP Beyond Charter School",
-    "nysed": "Kipp Beyond Charter School"
+    "lcgms": "KIPP Beyond Charter School"
    },
    "issues": []
   },
@@ -4016,7 +3705,7 @@
     "suny": "KIPP Beyond Charter School"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -4034,13 +3723,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "KIPP Bronx Charter School II",
     "opendata": "KIPP Elements Primary Charter School",
-    "nysed": "Kipp Bronx Charter School Ii",
     "suny": "KIPP Bronx Charter School II"
    },
    "issues": []
@@ -4060,13 +3747,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "KIPP Bronx Charter School III",
     "opendata": "KIPP All Charter School",
-    "nysed": "Kipp Bronx Charter School Iii",
     "suny": "KIPP Bronx Charter School III"
    },
    "issues": []
@@ -4086,13 +3771,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "KIPP Freedom Charter School",
     "opendata": "KIPP Freedom Charter School",
-    "nysed": "Kipp Freedom Charter School",
     "suny": "KIPP Freedom Charter School"
    },
    "issues": []
@@ -4112,13 +3795,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "KIPP Infinity Charter School",
     "opendata": "KIPP Infinity Charter School",
-    "nysed": "Kipp Infinity Charter School",
     "suny": "KIPP Infinity Charter School"
    },
    "issues": []
@@ -4138,13 +3819,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "KIPP NYC Washington Heights Academy Charter School",
     "opendata": "KIPP Washington Heights Middle School",
-    "nysed": "Kipp Nyc Washington Heights Academy",
     "suny": "KIPP NYC Washington Heights Academy Charter School"
    },
    "issues": []
@@ -4168,7 +3847,7 @@
     "suny": "KIPP S.T.A.R. College Prep Charter School"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -4185,13 +3864,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "KIPP S.T.A.R. College Preparatory Charter School",
-    "opendata": "KIPP STAR College Prep Charter School",
-    "nysed": "Kipp Star College Prep Cs"
+    "opendata": "KIPP STAR College Prep Charter School"
    },
    "issues": []
   },
@@ -4209,12 +3886,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Kwenda Collegiate Girls Charter School",
-    "nysed": "Kwenda Collegiate Girls Cs",
     "suny": "Kwenda Collegiate Girls Charter School"
    },
    "issues": []
@@ -4233,13 +3908,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "La Cima Charter School",
-    "opendata": "La Cima Charter School",
-    "nysed": "La Cima Charter School"
+    "opendata": "La Cima Charter School"
    },
    "issues": []
   },
@@ -4257,12 +3930,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Lamad Academy Charter School",
-    "nysed": "Lamad Academy Charter School",
     "suny": "Lamad Academy Charter School"
    },
    "issues": []
@@ -4286,7 +3957,7 @@
     "suny": "Lamad Arverne Academy Charter School"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -4303,13 +3974,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Launch Expeditionary Learning Charter School",
-    "opendata": "Launch Expeditionary Learning Charter School",
-    "nysed": "Launch Expeditionary Learning Cs"
+    "opendata": "Launch Expeditionary Learning Charter School"
    },
    "issues": []
   },
@@ -4328,13 +3997,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Leaders In Our Neighborhood Charter School",
     "opendata": "Hyde Leadership Charter School",
-    "nysed": "Leaders In Our Neighborhood Cs",
     "suny": "Leaders in Our Neighborhood Charter School"
    },
    "issues": []
@@ -4353,13 +4020,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "LEEP Dual Language Academy Charter School",
-    "opendata": "LEEP Dual Language Academy",
-    "nysed": "Leep Dual Language Academy Cs"
+    "opendata": "LEEP Dual Language Academy"
    },
    "issues": []
   },
@@ -4378,13 +4043,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Legacy College Preparatory Charter School",
     "opendata": "Legacy College Preparatory",
-    "nysed": "Legacy College Preparatory Cs",
     "suny": "Legacy College Preparatory Charter School"
    },
    "issues": []
@@ -4404,13 +4067,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Manhattan Charter School",
     "opendata": "Manhattan Charter School",
-    "nysed": "Manhattan Charter School",
     "suny": "Manhattan Charter School"
    },
    "issues": []
@@ -4456,7 +4117,7 @@
     "suny": "Math, Engineering, and Science Academy (MESA) Charter High School: South Brooklyn"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -4473,13 +4134,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Math, Engineering, and Science Academy Charter High School",
-    "opendata": "Math, Engineering, and Science Academy Charter Hig",
-    "nysed": "Mesa Charter High School"
+    "opendata": "Math, Engineering, and Science Academy Charter Hig"
    },
    "issues": []
   },
@@ -4496,12 +4155,10 @@
    "grades": "09,10,11,12",
    "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "Math, Engineering, and Science Academy Charter High School 2",
-    "nysed": "Mesa Charter Hs S Brooklyn"
+    "lcgms": "Math, Engineering, and Science Academy Charter High School 2"
    },
    "issues": []
   },
@@ -4520,13 +4177,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Merrick Academy - Queens Public Charter School",
     "opendata": "Merrick Academy - Queens Public Charter School",
-    "nysed": "Merrick Academy-Queens Public Charte",
     "suny": "Merrick Academy - Queens Public Charter School"
    },
    "issues": []
@@ -4546,13 +4201,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Middle Village Preparatory Charter School",
     "opendata": "Middle Village Prep Charter School",
-    "nysed": "Middle Village Prep Charter School",
     "suny": "Middle Village Preparatory Charter School"
    },
    "issues": []
@@ -4576,7 +4229,7 @@
     "suny": "Minisink Charter School"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -4593,13 +4246,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Mott Hall Charter School",
-    "opendata": "Mott Hall Charter School",
-    "nysed": "Mott Hall Charter School"
+    "opendata": "Mott Hall Charter School"
    },
    "issues": []
   },
@@ -4617,13 +4268,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Mott Haven Charter School",
-    "opendata": "Mott Haven Academy Charter School",
-    "nysed": "Mott Haven Academy Charter School"
+    "opendata": "Mott Haven Academy Charter School"
    },
    "issues": []
   },
@@ -4641,13 +4290,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Neighborhood Charter School of Harlem",
-    "opendata": "Neighborhood Charter School of Harlem",
-    "nysed": "Neighborhood Cs Of Harlem"
+    "opendata": "Neighborhood Charter School of Harlem"
    },
    "issues": []
   },
@@ -4665,13 +4312,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Neighborhood Charter School: Bronx",
-    "opendata": "Neighborhood Charter School: Bronx",
-    "nysed": "Neighborhood Cs-Bronx"
+    "opendata": "Neighborhood Charter School: Bronx"
    },
    "issues": []
   },
@@ -4689,13 +4334,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "New American Academy Charter School",
-    "opendata": "New American Academy Charter School",
-    "nysed": "New American Academy Cs"
+    "opendata": "New American Academy Charter School"
    },
    "issues": []
   },
@@ -4713,13 +4356,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "New Dawn Charter High School",
-    "opendata": "New Dawn Charter High School",
-    "nysed": "New Dawn Charter High School"
+    "opendata": "New Dawn Charter High School"
    },
    "issues": []
   },
@@ -4737,13 +4378,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "New Dawn Charter High School II",
-    "opendata": "New Dawn Charter High School II",
-    "nysed": "New Dawn Charter Hs Ii"
+    "opendata": "New Dawn Charter High School II"
    },
    "issues": []
   },
@@ -4761,13 +4400,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "New Heights Academy Charter School",
-    "opendata": "New Heights Academy Charter School",
-    "nysed": "New Heights Academy Charter School"
+    "opendata": "New Heights Academy Charter School"
    },
    "issues": []
   },
@@ -4785,13 +4422,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "New Ventures Charter School",
-    "opendata": "New Ventures Charter School",
-    "nysed": "New Ventures Charter School"
+    "opendata": "New Ventures Charter School"
    },
    "issues": []
   },
@@ -4832,13 +4467,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "New World Preparatory Charter School",
     "opendata": "New World Preparatory Charter School",
-    "nysed": "New World Prep Charter School",
     "suny": "New World Preparatory Charter School"
    },
    "issues": []
@@ -4858,13 +4491,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "New York City Charter School of the Arts",
     "opendata": "New York City Charter School of the Arts",
-    "nysed": "Nyc Charter School Of The Arts",
     "suny": "New York City Charter School of the Arts"
    },
    "issues": []
@@ -4883,13 +4514,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "New York French-American Charter School",
-    "opendata": "New York French American Charter School",
-    "nysed": "Ny French-American Charter School"
+    "opendata": "New York French American Charter School"
    },
    "issues": []
   },
@@ -4912,7 +4541,7 @@
     "suny": "Next Generation Charter School"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -4929,13 +4558,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Northside Charter High School",
-    "opendata": "Northside Charter High School",
-    "nysed": "Northside Charter High School"
+    "opendata": "Northside Charter High School"
    },
    "issues": []
   },
@@ -4954,13 +4581,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Nuasin Next Generation Charter School",
     "opendata": "Metropolitan Lighthouse Charter School",
-    "nysed": "Nuasin Next Generation Cs",
     "suny": "Nuasin Next Generation Charter School"
    },
    "issues": []
@@ -4980,13 +4605,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "NYC Autism Charter School Bronx",
     "opendata": "NYC Autism Charter School Bronx",
-    "nysed": "Nyc Autism Charter School Bronx",
     "suny": "NYC Autism Charter School Bronx"
    },
    "issues": []
@@ -5006,13 +4629,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "NYC Autism Charter School East Harlem",
     "opendata": "NYC Autism Charter School East Harlem",
-    "nysed": "Nyc Autism Charter-East Harlem",
     "suny": "NYC Autism Charter School East Harlem"
    },
    "issues": []
@@ -5031,13 +4652,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "NYC Charter High School for Architecture, Engineering and Construction Industries (AECI)",
-    "opendata": "NYC Charter High School for Architecture, Engineer",
-    "nysed": "Nyc Charter Hs - Aeci"
+    "opendata": "NYC Charter High School for Architecture, Engineer"
    },
    "issues": []
   },
@@ -5055,13 +4674,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Opportunity Charter School",
-    "opendata": "The Opportunity Charter School",
-    "nysed": "Opportunity Charter School"
+    "opendata": "The Opportunity Charter School"
    },
    "issues": []
   },
@@ -5080,13 +4697,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Our World Neighborhood Charter School",
     "opendata": "Our World Neighborhood Charter School",
-    "nysed": "Our World Neighborhood Charter",
     "suny": "Our World Neighborhood Charter School"
    },
    "issues": []
@@ -5106,13 +4721,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Our World Neighborhood Charter School 2",
     "opendata": "Our World Neighborhood Charter School 2",
-    "nysed": "Our World Neighborhood Cs 2",
     "suny": "Our World Neighborhood Charter School 2"
    },
    "issues": []
@@ -5131,12 +4744,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Our World Neighborhood Charter School 3",
-    "nysed": "Our World Neighborhood Cs 3",
     "suny": "Our World Neighborhood Charter School 3"
    },
    "issues": []
@@ -5156,13 +4767,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "PAVE Academy Charter School",
     "opendata": "PAVE Academy Charter School",
-    "nysed": "Pave Academy Charter School",
     "suny": "PAVE Academy Charter School"
    },
    "issues": []
@@ -5181,13 +4790,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Peninsula Preparatory Academy Charter School",
-    "opendata": "Peninsula Preparatory Academy Charter School",
-    "nysed": "Peninsula Prep Academy Cs"
+    "opendata": "Peninsula Preparatory Academy Charter School"
    },
    "issues": []
   },
@@ -5205,13 +4812,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Pharos Academy Charter School",
-    "opendata": "Bronx Lighthouse Charter School",
-    "nysed": "Pharos Academy Charter School"
+    "opendata": "Bronx Lighthouse Charter School"
    },
    "issues": []
   },
@@ -5229,13 +4834,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Renaissance Charter School",
-    "opendata": "Renaissance Charter School",
-    "nysed": "Renaissance Charter School"
+    "opendata": "Renaissance Charter School"
    },
    "issues": []
   },
@@ -5252,12 +4855,10 @@
    "grades": "0K,01,02,03,04,05,06,07,08,09,10,11,12",
    "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "Renaissance Charter School 2",
-    "nysed": "Renaissance Charter School 2"
+    "lcgms": "Renaissance Charter School 2"
    },
    "issues": []
   },
@@ -5274,12 +4875,10 @@
    "grades": "06,07,08,09,10,11,12",
    "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "Richmond Preparatory Charter School",
-    "nysed": "Richmond Prep Charter School"
+    "lcgms": "Richmond Preparatory Charter School"
    },
    "issues": []
   },
@@ -5297,13 +4896,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Riverton Street Charter School",
-    "opendata": "Riverton Street Charter School",
-    "nysed": "Riverton Street Charter School"
+    "opendata": "Riverton Street Charter School"
    },
    "issues": []
   },
@@ -5321,13 +4918,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Rochdale Early Advantage Charter School",
-    "opendata": "Rochdale Early Advantage Charter School",
-    "nysed": "Rochdale Early Advantage Cs"
+    "opendata": "Rochdale Early Advantage Charter School"
    },
    "issues": []
   },
@@ -5345,13 +4940,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "School in the Square Public Charter School",
-    "opendata": "School in the Square Public Charter School",
-    "nysed": "School In The Square Public Cs"
+    "opendata": "School in the Square Public Charter School"
    },
    "issues": []
   },
@@ -5370,18 +4963,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Sisulu-Walker Charter School of Harlem",
     "opendata": "Sisulu-Walker Charter School of Harlem",
-    "nysed": "Sisulu-Walker Charter School",
     "suny": "Sisulu-Walker Charter School of Harlem"
    },
-   "issues": [
-    "BEDS code differs: DOE 800000047050; NYSED 310500860804"
-   ]
+   "issues": []
   },
   {
    "id": "320700860889",
@@ -5397,13 +4986,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "South Bronx Charter School for International Cultures and the Arts",
-    "opendata": "South Bronx Charter School for International Cultu",
-    "nysed": "South Bronx Charter School"
+    "opendata": "South Bronx Charter School for International Cultu"
    },
    "issues": []
   },
@@ -5421,13 +5008,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "South Bronx Classical Charter School",
-    "opendata": "South Bronx Classical Charter School",
-    "nysed": "South Bronx Classical Charter School"
+    "opendata": "South Bronx Classical Charter School"
    },
    "issues": []
   },
@@ -5445,13 +5030,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "South Bronx Classical Charter School II",
-    "opendata": "South Bronx Classical Charter School II",
-    "nysed": "South Bronx Classical Cs Ii"
+    "opendata": "South Bronx Classical Charter School II"
    },
    "issues": []
   },
@@ -5469,13 +5052,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "South Bronx Classical Charter School III",
-    "opendata": "South Bronx Classical Charter School III",
-    "nysed": "South Bronx Classical Cs Iii"
+    "opendata": "South Bronx Classical Charter School III"
    },
    "issues": []
   },
@@ -5493,13 +5074,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "South Bronx Classical Charter School IV",
-    "opendata": "South Bronx Classical Charter School IV",
-    "nysed": "South Bronx Classical Charter Sch Iv"
+    "opendata": "South Bronx Classical Charter School IV"
    },
    "issues": []
   },
@@ -5517,17 +5096,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "South Bronx Classical Charter School V",
-    "nysed": "South Bronx Classical Cs V",
     "suny": "South Bronx Classical Charter School V"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 320800861204; NYSED 321000861204"
-   ]
+   "issues": []
   },
   {
    "id": "320900861100",
@@ -5543,13 +5118,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "South Bronx Community Charter High School",
-    "opendata": "South Bronx Community Charter School",
-    "nysed": "Success Academy Cs-Nyc 14"
+    "opendata": "South Bronx Community Charter School"
    },
    "issues": []
   },
@@ -5567,13 +5140,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "South Bronx Early College Academy Charter School",
-    "opendata": "South Bronx Early College Academy Charter School",
-    "nysed": "South Bronx Early College Academy Cs"
+    "opendata": "South Bronx Early College Academy Charter School"
    },
    "issues": []
   },
@@ -5591,13 +5162,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "St. HOPE Leadership Academy Charter School",
-    "opendata": "St. HOPE Leadership Academy Charter School",
-    "nysed": "St Hope Leadership Academy Cs"
+    "opendata": "St. HOPE Leadership Academy Charter School"
    },
    "issues": []
   },
@@ -5614,12 +5183,10 @@
    "grades": "0K,01,02,03,04,05",
    "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "Staten Island Hebrew Public Charter School",
-    "nysed": "Staten Island Hebrew Public Cs"
+    "lcgms": "Staten Island Hebrew Public Charter School"
    },
    "issues": []
   },
@@ -5638,13 +5205,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Storefront Academy Charter School",
     "opendata": "Storefront Academy Charter School",
-    "nysed": "Storefront Academy Cs",
     "suny": "Storefront Academy Charter School"
    },
    "issues": []
@@ -5663,13 +5228,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Storefront Academy Harlem Charter School",
-    "opendata": "Storefront Academy Harlem Charter School",
-    "nysed": "Storefront Academy Harlem Cs"
+    "opendata": "Storefront Academy Harlem Charter School"
    },
    "issues": []
   },
@@ -5687,12 +5250,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Strive Charter School",
-    "nysed": "Strive Charter School",
     "suny": "Strive Charter School"
    },
    "issues": []
@@ -5712,19 +5273,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Urban Dove Team Charter School IV",
     "opendata": "New Visions A.I.M. Charter High School I",
-    "nysed": "Success Academy Cs-Bed Stuy 1",
     "suny": "Success Academy Charter School - Bed Stuy 1"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331400861007; NYSED 310400861007",
-    "borough differs: DOE Brooklyn; NYSED Manhattan; SUNY Brooklyn"
-   ]
+   "issues": []
   },
   {
    "id": "331400861022",
@@ -5741,18 +5297,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Bed Stuy 2",
     "opendata": "Success Academy Charter School - Bed-Stuy 2",
-    "nysed": "Success Academy Cs-Bed Stuy 2",
     "suny": "Success Academy Charter School - Bed Stuy 2"
    },
-   "issues": [
-    "borough differs: DOE Queens; NYSED Brooklyn; SUNY Queens"
-   ]
+   "issues": []
   },
   {
    "id": "331600861095",
@@ -5769,19 +5321,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Bed Stuy 3",
     "opendata": "Success Academy Charter School - Bed Stuy 3",
-    "nysed": "Success Academy Cs - Bed Stuy 3",
     "suny": "Success Academy Charter School - Bed Stuy 3"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331600861095; NYSED 342400861095",
-    "borough differs: DOE Brooklyn; NYSED Queens; SUNY Brooklyn"
-   ]
+   "issues": []
   },
   {
    "id": "332100861075",
@@ -5798,19 +5345,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Atmosphere Academy Public Charter School",
     "opendata": "Atmosphere Charter School",
-    "nysed": "Success Academy Cs - Bensonhurst",
     "suny": "Success Academy Charter School - Bensonhurst"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 332100861075; NYSED 321000861075",
-    "borough differs: DOE Brooklyn; NYSED Bronx; SUNY Brooklyn"
-   ]
+   "issues": []
   },
   {
    "id": "332200861076",
@@ -5827,19 +5369,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Bronx Charter School for Better Learning II",
     "opendata": "Bronx Charter School for Better Learning II",
-    "nysed": "Success Academy Cs - Bergen Beach",
     "suny": "Success Academy Charter School - Bergen Beach"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 332200861076; NYSED 321100861076",
-    "borough differs: DOE Brooklyn; NYSED Bronx; SUNY Brooklyn"
-   ]
+   "issues": []
   },
   {
    "id": "320700860981",
@@ -5856,13 +5393,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Bronx 1",
     "opendata": "Success Academy Charter School - Bronx 1",
-    "nysed": "Success Academy Cs-Bronx 1",
     "suny": "Success Academy Charter School - Bronx 1"
    },
    "issues": []
@@ -5882,13 +5417,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Bronx 2",
     "opendata": "Success Academy Charter School - Bronx 2",
-    "nysed": "Success Academy Cs-Bronx 2",
     "suny": "Success Academy Charter School - Bronx 2"
    },
    "issues": []
@@ -5908,18 +5441,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Bronx 3",
     "opendata": "Success Academy Charter School - Bronx 3",
-    "nysed": "Success Academy Cs-Bronx 3",
     "suny": "Success Academy Charter School - Bronx 3"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 320800861044; NYSED 320900861044"
-   ]
+   "issues": []
   },
   {
    "id": "320800861074",
@@ -5936,18 +5465,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Amber Charter School Kingsbridge",
     "opendata": "Amber Charter School II",
-    "nysed": "Success Academy Cs - Bronx 4",
     "suny": "Success Academy Charter School - Bronx 4"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 320800861074; NYSED 321000861074"
-   ]
+   "issues": []
   },
   {
    "id": "333200861096",
@@ -5964,13 +5489,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Bushwick",
     "opendata": "Success Academy Charter School - Bushwick",
-    "nysed": "Success Academy Cs-Bushwick",
     "suny": "Success Academy Charter School - Bushwick"
    },
    "issues": []
@@ -5990,13 +5513,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Cobble Hill",
     "opendata": "Success Academy Charter School - Cobble Hill",
-    "nysed": "Success Academy Cs-Cobble Hill",
     "suny": "Success Academy Charter School - Cobble Hill"
    },
    "issues": []
@@ -6016,13 +5537,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Crown Heights",
     "opendata": "Success Academy Crown Heights (Brooklyn 7)",
-    "nysed": "Success Academy Cs-Crown Heights",
     "suny": "Success Academy Charter School - Crown Heights"
    },
    "issues": []
@@ -6042,13 +5561,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Far Rockaway",
     "opendata": "Success Academy Charter School - Far Rockaway",
-    "nysed": "Success Academy Cs-Far Rockaway",
     "suny": "Success Academy Charter School - Far Rockaway"
    },
    "issues": []
@@ -6068,13 +5585,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Flatbush",
     "opendata": "Success Academy Charter School - Flatbush",
-    "nysed": "Success Academy Cs-Flatbush",
     "suny": "Success Academy Charter School - Flatbush"
    },
    "issues": []
@@ -6094,13 +5609,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Harlem 1",
     "opendata": "Success Academy Charter School - Harlem 1",
-    "nysed": "Success Academy Cs-Harlem 1",
     "suny": "Success Academy Charter School - Harlem 1"
    },
    "issues": []
@@ -6120,13 +5633,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Harlem 2",
     "opendata": "Success Academy Charter School - Harlem 2",
-    "nysed": "Success Academy Cs-Harlem 2",
     "suny": "Success Academy Charter School - Harlem 2"
    },
    "issues": []
@@ -6146,13 +5657,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Harlem 3",
     "opendata": "Success Academy Charter School - Harlem 3",
-    "nysed": "Success Academy Cs - Harlem 3",
     "suny": "Success Academy Charter School - Harlem 3"
    },
    "issues": []
@@ -6172,13 +5681,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Harlem 4",
     "opendata": "Success Academy Charter School - Harlem 4",
-    "nysed": "Success Academy Cs-Harlem 4",
     "suny": "Success Academy Charter School - Harlem 4"
    },
    "issues": []
@@ -6198,13 +5705,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Harlem 5",
     "opendata": "Success Academy Charter School - Harlem 5",
-    "nysed": "Success Academy Cs-Harlem 5",
     "suny": "Success Academy Charter School - Harlem 5"
    },
    "issues": []
@@ -6224,13 +5729,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Hell's Kitchen",
     "opendata": "Success Academy Hell's Kitchen (Manhattan 2)",
-    "nysed": "Success Acad Cs-Hell'S Kitchen",
     "suny": "Success Academy Charter School - Hell's Kitchen"
    },
    "issues": []
@@ -6250,13 +5753,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Hudson Yards",
     "opendata": "Success Academy Charter School - Hudson Yards",
-    "nysed": "Success Academy Cs-Hudson Yards",
     "suny": "Success Academy Charter School - Hudson Yards"
    },
    "issues": []
@@ -6276,13 +5777,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Norwood",
     "opendata": "Success Academy Charter School - Harlem 6",
-    "nysed": "Success Academy Cs - Norwood",
     "suny": "Success Academy Charter School - Norwood"
    },
    "issues": []
@@ -6301,17 +5800,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - NYC 12",
-    "nysed": "Success Academy Cs-Nyc 12",
     "suny": "Success Academy Charter School - NYC 12"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 342400861098; NYSED 320800861098"
-   ]
+   "issues": []
   },
   {
    "id": "38400010422",
@@ -6333,9 +5828,7 @@
     "lcgms": "Success Academy Charter School - NYC 14",
     "suny": "Success Academy Charter School - NYC 14"
    },
-   "issues": [
-    "Not listed by NYSED"
-   ]
+   "issues": []
   },
   {
    "id": "success-academy-15",
@@ -6356,7 +5849,7 @@
     "suny": "Success Academy Charter School - NYC 15"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -6378,7 +5871,7 @@
     "suny": "Success Academy Charter School - NYC 18"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -6395,17 +5888,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - NYC 5",
-    "nysed": "Success Academy Cs-Nyc 5",
     "suny": "Success Academy Charter School - NYC 5"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331300861091; NYSED 321100861091"
-   ]
+   "issues": []
   },
   {
    "id": "331400861092",
@@ -6421,17 +5910,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - NYC 6",
-    "nysed": "Success Academy Cs-Nyc 6",
     "suny": "Success Academy Charter School - NYC 6"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331400861092; NYSED 321100861092"
-   ]
+   "issues": []
   },
   {
    "id": "331500861093",
@@ -6447,17 +5932,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - NYC 7",
-    "nysed": "Success Academy Cs-Nyc 7",
     "suny": "Success Academy Charter School - NYC 7"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331500861093; NYSED 321000861093"
-   ]
+   "issues": []
   },
   {
    "id": "331700861040",
@@ -6474,13 +5955,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Prospect Heights",
     "opendata": "Success Academy Prospect Heights (Brooklyn 6)",
-    "nysed": "Success Acad Cs-Prospect Heights",
     "suny": "Success Academy Charter School - Prospect Heights"
    },
    "issues": []
@@ -6504,7 +5983,7 @@
     "suny": "Success Academy Charter School - Rosedale"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -6522,18 +6001,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Sheepshead Bay",
     "opendata": "Success Academy Fort Greene (Brooklyn 5)",
-    "nysed": "Success Academy Cs-Sheepshead",
     "suny": "Success Academy Charter School - Sheepshead Bay"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331300861039; NYSED 332200861039"
-   ]
+   "issues": []
   },
   {
    "id": "342700861099",
@@ -6550,13 +6025,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - South Jamaica",
     "opendata": "Success Academy Charter School - South Jamaica",
-    "nysed": "Success Academy Cs-South Jamaica",
     "suny": "Success Academy Charter School - South Jamaica"
    },
    "issues": []
@@ -6576,13 +6049,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Springfield Gardens - New York 6",
     "opendata": "Success Academy Charter School - Springfield Garde",
-    "nysed": "Success Academy Cs - Springfield",
     "suny": "Success Academy Charter School - Springfield Gardens"
    },
    "issues": []
@@ -6602,13 +6073,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Union Square",
     "opendata": "Success Academy Union Square (Manhattan 1)",
-    "nysed": "Success Academy Cs-Union Square",
     "suny": "Success Academy Charter School - Union Square"
    },
    "issues": []
@@ -6628,13 +6097,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Upper West",
     "opendata": "Success Academy Charter School - Upper West",
-    "nysed": "Success Academy Cs-Upper West",
     "suny": "Success Academy Charter School - Upper West"
    },
    "issues": []
@@ -6654,13 +6121,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Rosalyn Yalow Charter School",
     "opendata": "Rosalyn Yalow Charter School",
-    "nysed": "Rosalyn Yalow Charter School",
     "suny": "Success Academy Charter School - Washington Heights"
    },
    "issues": []
@@ -6679,13 +6144,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Success Academy Charter School - Williamsburg",
-    "opendata": "Success Academy Charter School - Williamsburg",
-    "nysed": "Success Academy Cs-Williamsburg"
+    "opendata": "Success Academy Charter School - Williamsburg"
    },
    "issues": []
   },
@@ -6708,7 +6171,7 @@
     "suny": "Success Academy Charter School - Williamsburg"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -6725,12 +6188,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School \u2013 Bronx 5 Upper",
-    "nysed": "Success Academy Cs-Bronx 5 Upper",
     "suny": "Success Academy Charter School - Bronx 5 Upper"
    },
    "issues": []
@@ -6749,12 +6210,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Success Academy Charter School \u2013 NYC 17",
-    "nysed": "Success Academy Cs - Nyc 17",
     "suny": "Success Academy Charter School - NYC 17"
    },
    "issues": []
@@ -6773,13 +6232,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Summit Academy Charter School",
-    "opendata": "Summit Academy Charter School",
-    "nysed": "Summit Academy Charter School"
+    "opendata": "Summit Academy Charter School"
    },
    "issues": []
   },
@@ -6797,13 +6254,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "The Equality Charter School",
-    "opendata": "The Equality Charter School",
-    "nysed": "Equality Charter School"
+    "opendata": "The Equality Charter School"
    },
    "issues": []
   },
@@ -6821,13 +6276,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "The Equity Project Charter School",
-    "opendata": "The Equity Project Charter School (TEP)",
-    "nysed": "Equity Project Charter School"
+    "opendata": "The Equity Project Charter School (TEP)"
    },
    "issues": []
   },
@@ -6868,13 +6321,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Bed-Stuy East Charter School NYC",
     "opendata": "Bedford Stuyvesant Collegiate Charter School",
-    "nysed": "Uncommon Bed-Stuy East Cs Nyc",
     "suny": "Uncommon Bed-Stuy East Charter School NYC"
    },
    "issues": []
@@ -6894,13 +6345,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Bed-Stuy West Charter School NYC",
     "opendata": "Leadership Prep Bedford Stuyvesant Uncommon Prep C",
-    "nysed": "Uncommon Bed-Stuy West Cs Nyc",
     "suny": "Uncommon Bed-Stuy West Charter School NYC"
    },
    "issues": []
@@ -6920,13 +6369,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Brownsville North Charter School NYC",
     "opendata": "Leadership Preparatory Ocean Hill Charter School",
-    "nysed": "Uncommon Brownsville North Cs Nyc",
     "suny": "Uncommon Brownsville North Charter School NYC"
    },
    "issues": []
@@ -6946,13 +6393,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Brownsville South Charter School NYC",
     "opendata": "Leadership Preparatory Brownsville Charter School",
-    "nysed": "Uncommon Brownsville South Cs Nyc",
     "suny": "Uncommon Brownsville South Charter School NYC"
    },
    "issues": []
@@ -6972,13 +6417,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Canarsie Charter School NYC",
     "opendata": "Leadership Prep Canarsie Charter School (Leadershi",
-    "nysed": "Uncommon Canarsie Cs Nyc",
     "suny": "Uncommon Canarsie Charter School NYC"
    },
    "issues": []
@@ -6998,13 +6441,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Crown Heights Charter School NYC",
     "opendata": "Ocean Hill Collegiate Charter School",
-    "nysed": "Uncommon Crown Heights Cs Nyc",
     "suny": "Uncommon Crown Heights Charter School NYC"
    },
    "issues": []
@@ -7024,13 +6465,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Excellence Boys Charter School NYC",
     "opendata": "Excellence Boys Charter School",
-    "nysed": "Uncommon Excellence Boys Cs Nyc",
     "suny": "Uncommon Excellence Boys Charter School NYC"
    },
    "issues": []
@@ -7050,13 +6489,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Excellence Girls Charter School NYC",
     "opendata": "Excellence Girls Charter School",
-    "nysed": "Uncommon Excellence Girls Cs Nyc",
     "suny": "Uncommon Excellence Girls Charter School NYC"
    },
    "issues": []
@@ -7076,13 +6513,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Kings Charter School NYC",
     "opendata": "Kings Collegiate Charter School",
-    "nysed": "Uncommon Kings Charter School Nyc",
     "suny": "Uncommon Kings Charter School NYC"
    },
    "issues": []
@@ -7106,7 +6541,7 @@
     "suny": "Uncommon New York City Charter School #1"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -7124,13 +6559,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Uncommon Williamsburg Charter School NYC",
     "opendata": "Williamsburg Collegiate Charter School",
-    "nysed": "Uncommon Williamsburg Cs Nyc",
     "suny": "Uncommon Williamsburg Charter School NYC"
    },
    "issues": []
@@ -7150,13 +6583,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "United Charter High School for Advanced Math and Science",
     "opendata": "New Visions Charter High School for Advanced Math",
-    "nysed": "United Charter Hs-Adv Math/Sciece",
     "suny": "United Charter High School for Advanced Math and Science"
    },
    "issues": []
@@ -7175,13 +6606,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "United Charter High School for Advanced Math and Science ll",
-    "opendata": "New Visions Charter High School for Advanced Math",
-    "nysed": "United Charter Hs-Adv Ma/Sci Ii"
+    "opendata": "New Visions Charter High School for Advanced Math"
    },
    "issues": []
   },
@@ -7199,13 +6628,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "United Charter High School for Advanced Math and Science lll",
-    "opendata": "New Visions Charter High School for Advanced Math",
-    "nysed": "United Chtr Hs-Adv Ma/Sci Iii"
+    "opendata": "New Visions Charter High School for Advanced Math"
    },
    "issues": []
   },
@@ -7223,13 +6650,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "United Charter High School for Advanced Math and Science lV",
-    "opendata": "New Visions Charter High School for Advanced Math",
-    "nysed": "United Charter Hs-Adv Ma/Sci Iv"
+    "opendata": "New Visions Charter High School for Advanced Math"
    },
    "issues": []
   },
@@ -7248,13 +6673,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "United Charter High School for the Humanities",
     "opendata": "New Visions Charter High School for the Humanities",
-    "nysed": "United Charter Hs-Humanities",
     "suny": "United Charter High School for the Humanities"
    },
    "issues": []
@@ -7273,13 +6696,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "United Charter High School for the Humanities II",
-    "opendata": "New Visions Charter High School for the Humanities",
-    "nysed": "United Charter Hs-Humanities Ii"
+    "opendata": "New Visions Charter High School for the Humanities"
    },
    "issues": []
   },
@@ -7297,13 +6718,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "United Charter High School for the Humanities lV",
-    "opendata": "New Visions Charter High School for the Humanities",
-    "nysed": "United Charter Hs-Humanities Iv"
+    "opendata": "New Visions Charter High School for the Humanities"
    },
    "issues": []
   },
@@ -7321,13 +6740,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Unity Preparatory Charter School of Brooklyn",
-    "opendata": "Unity Prep Charter School",
-    "nysed": "Unity Prep Cs Of Brooklyn"
+    "opendata": "Unity Prep Charter School"
    },
    "issues": []
   },
@@ -7346,13 +6763,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "University Prep Charter High School",
     "opendata": "University Prep Charter High School",
-    "nysed": "University Prep Charter High School",
     "suny": "University Prep Charter High School"
    },
    "issues": []
@@ -7372,13 +6787,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "University Prep Charter Middle School",
     "opendata": "University Prep Charter Middle School",
-    "nysed": "University Prep Charter Ms",
     "suny": "University Prep Charter Middle School"
    },
    "issues": []
@@ -7398,18 +6811,14 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Urban Assembly Charter School for Computer Science",
     "opendata": "The Urban Assembly Charter School for Computer Sci",
-    "nysed": "Urban Assembly Cs - Computer Science",
     "suny": "Urban Assembly Charter School for Computer Science"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 321200861107; NYSED 320700861107"
-   ]
+   "issues": []
   },
   {
    "id": "332200861006",
@@ -7425,13 +6834,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Urban Dove Team Charter School",
-    "opendata": "Urban Dove Charter School",
-    "nysed": "Urban Dove Team Charter School"
+    "opendata": "Urban Dove Charter School"
    },
    "issues": []
   },
@@ -7449,13 +6856,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Urban Dove Team Charter School II",
-    "opendata": "Urban Dove Team Charter School II",
-    "nysed": "Urban Dove Team Charter School Ii"
+    "opendata": "Urban Dove Team Charter School II"
    },
    "issues": []
   },
@@ -7474,13 +6879,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Urban Dove Team Charter School III",
     "opendata": "New Visions A.I.M. Charter High School II",
-    "nysed": "Urban Dove Team Charter School Iii",
     "suny": "Urban Dove Team Charter School III"
    },
    "issues": []
@@ -7504,7 +6907,7 @@
     "suny": "Urban Dove Team Charter School IV"
    },
    "issues": [
-    "Not listed by DOE, NYSED"
+    "Not listed by DOE"
    ]
   },
   {
@@ -7521,17 +6924,13 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Urban Dove Team Charter School V",
-    "nysed": "Urban Dove Team Charter School V",
     "suny": "Urban Dove Team Charter School V"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 331300861210; NYSED 333200861210"
-   ]
+   "issues": []
   },
   {
    "id": "342800861152",
@@ -7548,13 +6947,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Valence College Preparatory Charter School",
     "opendata": "Valence College Preparatory Charter School",
-    "nysed": "Valence College Prep Cs",
     "suny": "Valence College Preparatory Charter School"
    },
    "issues": []
@@ -7573,13 +6970,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "VOICE Charter School of New York",
-    "opendata": "VOICE Charter School of New York",
-    "nysed": "Voice Charter School Of New York"
+    "opendata": "VOICE Charter School of New York"
    },
    "issues": []
   },
@@ -7597,13 +6992,11 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "WHIN Music Community Charter School",
-    "opendata": "WHIN Music Community",
-    "nysed": "Whin Music Community Cs"
+    "opendata": "WHIN Music Community"
    },
    "issues": []
   },
@@ -7621,12 +7014,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Wildflower New York Charter School",
-    "nysed": "Wildflower New York Cs",
     "suny": "Wildflower New York Charter School"
    },
    "issues": []
@@ -7645,15 +7036,35 @@
    "authorizer": null,
    "in": {
     "lcgms": true,
-    "opendata": true,
-    "nysed": true
+    "opendata": true
    },
    "names": {
     "lcgms": "Williamsburg Charter High School",
-    "opendata": "Williamsburg Charter High School",
-    "nysed": "Williamsburg Charter High School"
+    "opendata": "Williamsburg Charter High School"
    },
    "issues": []
+  },
+  {
+   "id": "zeta-queens-flushing",
+   "name": "Zeta Charter School - Queens Flushing",
+   "beds": null,
+   "dbn": null,
+   "address": "133-50 41st Avenue, Flushing",
+   "borough": "Queens",
+   "zip": null,
+   "lat": 40.757757681537,
+   "lon": -73.830297924145,
+   "grades": "K-1",
+   "authorizer": "SUNY Trustees",
+   "in": {
+    "suny": true
+   },
+   "names": {
+    "suny": "Zeta Charter School - Queens Flushing"
+   },
+   "issues": [
+    "Not listed by DOE"
+   ]
   },
   {
    "id": "320900861181",
@@ -7669,12 +7080,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Zeta Charter School \u2013 Mount Eden",
-    "nysed": "Zeta Charter School-Bronx Mount Eden",
     "suny": "Zeta Charter School - Bronx Mount Eden"
    },
    "issues": []
@@ -7690,20 +7099,14 @@
    "lat": 40.757757681537,
    "lon": -73.830297924145,
    "grades": "0K,01,02,03,04,05,06,07,08,09,10,11,12",
-   "authorizer": "SUNY Trustees",
+   "authorizer": null,
    "in": {
-    "lcgms": true,
-    "nysed": true,
-    "suny": true
+    "lcgms": true
    },
    "names": {
-    "lcgms": "Zeta Charter School \u2013 Queens 2",
-    "nysed": "Zeta Cs - Queens Flushing",
-    "suny": "Zeta Charter School - Queens Flushing"
+    "lcgms": "Zeta Charter School \u2013 Queens 2"
    },
-   "issues": [
-    "District part of BEDS code differs (school may have moved): DOE 342400861208; NYSED 342500861208"
-   ]
+   "issues": []
   },
   {
    "id": "342400861207",
@@ -7719,12 +7122,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Zeta Charter School \u2013 Queens Elmhurst",
-    "nysed": "Zeta Cs - Queens Elmhurst",
     "suny": "Zeta Charter School - Queens Elmhurst"
    },
    "issues": []
@@ -7743,12 +7144,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Zeta Charter School \u2013 Queens Jamaica",
-    "nysed": "Zeta Cs - Queens Jamaica",
     "suny": "Zeta Charter School - Queens Jamaica"
    },
    "issues": []
@@ -7767,12 +7166,10 @@
    "authorizer": "SUNY Trustees",
    "in": {
     "lcgms": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Zeta Charter School \u2013 Tremont Park",
-    "nysed": "Zeta Charter - Bronx Tremont Park",
     "suny": "Zeta Charter School - Bronx Tremont Park"
    },
    "issues": []
@@ -7792,13 +7189,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Zeta Charter Schools - Inwood",
     "opendata": "Zeta Charter Schools - New York City 1",
-    "nysed": "Zeta Charter School - Inwood",
     "suny": "Zeta Charter School - Inwood"
    },
    "issues": []
@@ -7818,13 +7213,11 @@
    "in": {
     "lcgms": true,
     "opendata": true,
-    "nysed": true,
     "suny": true
    },
    "names": {
     "lcgms": "Zeta Charter Schools - South Bronx",
     "opendata": "Zeta Charter Schools - New York City 2",
-    "nysed": "Zeta Charter School-South Bronx",
     "suny": "Zeta Charter School - South Bronx"
    },
    "issues": []
